@@ -1,0 +1,73 @@
+{
+  "slug": "sponsored-labels-in-ai-answers-miss-the-bigger-trust-problem",
+  "title": "Sponsored labels in AI answers miss the bigger trust problem",
+  "url": "https://mediacopilot.ai/sponsored-labels-in-ai-answers-miss-the-bigger-trust-problem/",
+  "notes": "Emphasis markup: [[word]] renders in the accent yellow. Use on two slides per set at most.",
+  "slides": [
+    {
+      "type": "cover",
+      "lines": [
+        "Sponsored labels are coming to AI answers.",
+        "They point the trust question at the wrong target.",
+        "Where it should point instead:"
+      ]
+    },
+    {
+      "type": "story",
+      "headline": "The label gets messy fast.",
+      "deck": "A sponsored tag on a source could leave readers thinking the AI platform got paid rather than the publisher. And it could backfire, nudging you to second-guess the answer the AI already judged the most useful."
+    },
+    {
+      "type": "number",
+      "big": "86%",
+      "text": "of answers from ChatGPT, Google's AI Overviews and Perplexity cited at least one page carrying a commercial disclosure, one study found. Carry those over and nearly every shopping answer would wear a label."
+    },
+    {
+      "type": "hero",
+      "headline": "Ask AI for air fryer picks and you've hired a [[researcher]].",
+      "deck": "Auditing sources is the very job you're giving the AI."
+    },
+    {
+      "type": "story",
+      "headline": "Follow the platform's money.",
+      "deck": "In a University of Michigan study, about half the participants missed chatbot ads even when they were labeled. Shoppers who clicked ChatGPT ads bought at 0.37%, against 2.21% from regular answers."
+    },
+    {
+      "type": "quote",
+      "quote": "“a fee based on the transactions that we help facilitate”",
+      "deck": "Mark Zuckerberg on Meta's October earnings call, on how Muse will make money. In Pete Pachal's tests, Meta's agent generally recommended things you could buy without leaving Muse."
+    },
+    {
+      "type": "story",
+      "headline": "Switching agents is harder than switching search engines.",
+      "deck": "You could argue the market will sort this out. But an agent that knows your email, your calendar and what you bought last month is a lot harder to fire than a search engine."
+    },
+    {
+      "type": "list",
+      "lead": "What a loyal agent would do:",
+      "items": [
+        "Put your needs and wishes first.",
+        "Be open about any conflicts in play.",
+        "Accept no kickbacks."
+      ],
+      "tail": "Consumer Reports calls it loyalty by design."
+    },
+    {
+      "type": "thesis",
+      "text": "Labels protect readers from sketchy [[sources]]. What protects us from sketchy [[agents]] hasn't been invented yet."
+    },
+    {
+      "type": "closer",
+      "lines": [
+        "Full column at mediacopilot.ai.",
+        "Link in bio."
+      ],
+      "question": "How would you check whether your AI agent is working for you?",
+      "footer": "mediacopilot.ai"
+    }
+  ],
+  "captions": {
+    "instagram": "One study found 86% of AI answers cited at least one page carrying a commercial disclosure. Carry those labels over and nearly every shopping answer would wear one.\nPete Pachal's column this week argues the label debate points the trust question at the wrong target. What matters is whether the agent answering you is loyal to you, and nothing yet lets you verify it.\nHave you ever caught a chatbot steering you toward a purchase?\nLink in bio.\n#AI #Publishing #Journalism #PR #MediaIndustry",
+    "linkedin": "When Pew tracked how people use Google, they clicked a link inside an AI summary on just 1% of visits. Auditing sources is the job users have handed to the AI, which is why Pete Pachal argues sponsored labels in AI answers aim at the wrong target.\n\nThe open question is whether the agent is loyal to the user. Consumer Reports calls that loyalty by design, Sen. Mark Warner wants it in law, and Perplexity dropped ads this year because, as one executive put it, a user needs to believe this is the best possible answer.\n\nThe column: https://mediacopilot.ai/sponsored-labels-in-ai-answers-miss-the-bigger-trust-problem/"
+  }
+}
