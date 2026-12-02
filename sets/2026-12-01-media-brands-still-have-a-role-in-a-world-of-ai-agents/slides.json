@@ -1,0 +1,73 @@
+{
+  "slug": "media-brands-still-have-a-role-in-a-world-of-ai-agents",
+  "title": "Media brands still have a role in a world of AI agents",
+  "url": "https://mediacopilot.ai/media-brands-still-have-a-role-in-a-world-of-ai-agents/",
+  "notes": "Emphasis markup: [[word]] renders in the accent yellow. Use on two slides per set at most.",
+  "slides": [
+    {
+      "type": "cover",
+      "lines": [
+        "Soon your AI agent will shop, cancel and complain for you.",
+        "Bots dealing with bots.",
+        "Somebody still has to say who's honest:"
+      ]
+    },
+    {
+      "type": "story",
+      "headline": "One agent, one minute, almost $300 back.",
+      "deck": "Abdulaziz Al Jaziri of the Dubai Future Foundation asked his agent to check his bills. It found a canceled telecom service still charging him, complained, and when 24 hours passed, went to the regulator."
+    },
+    {
+      "type": "hero",
+      "headline": "Dubai is learning what publishers already learned the hard way.",
+      "deck": "For users, bots mean found money. For media, they've meant nobody visits the site."
+    },
+    {
+      "type": "story",
+      "headline": "The pitch: no more middlemen.",
+      "deck": "Siri co-founder Tom Gruber says buyer agents will simply find honest seller agents, no Amazon needed. Publishers know the other kind: thousands of bad bots scraping at massive scale, and almost none of them paying."
+    },
+    {
+      "type": "quote",
+      "quote": "“You need a third-party verifier.”",
+      "deck": "Khalifa Al Qama, research chief at the Dubai Future Foundation. The problem, he admits: for agents, nobody has built one yet."
+    },
+    {
+      "type": "number",
+      "big": "800",
+      "text": "of the nearly 2,000 companies that claimed to be AI companies passed Dubai's AI Seal, the city's test for real AI rather than dressed-up automation."
+    },
+    {
+      "type": "hero",
+      "headline": "In a world of agents, your brand is the [[seal]].",
+      "deck": "No solo reporter matches the trust a masthead like The Atlantic carries."
+    },
+    {
+      "type": "list",
+      "lead": "What Dubai's seal buys a company:",
+      "items": [
+        "Government contracts require it.",
+        "Private buyers want it too.",
+        "About $212 million in deals so far."
+      ],
+      "tail": "Publishers have the trust, not the checks."
+    },
+    {
+      "type": "thesis",
+      "text": "Bots dealing with bots still need a brand they can [[trust]]. Publishers already have that. What nobody has worked out is who will [[pay]] for it."
+    },
+    {
+      "type": "closer",
+      "lines": [
+        "Full column at mediacopilot.ai.",
+        "Link in bio."
+      ],
+      "question": "What would it take for you to trust a bot that's dealing with another bot?",
+      "footer": "mediacopilot.ai"
+    }
+  ],
+  "captions": {
+    "instagram": "Unbundle a newsroom into solo reporters, each selling to readers' AI agents, and every one of them starts rebuilding trust from zero. No single person has matched the institutional trust of a masthead like The Atlantic.\nPete Pachal's column this week, reported from Dubai Future Week, makes the case that in a world of bots dealing with bots, the publisher's brand is the verifier. Dubai has already turned its own version of that seal into a business.\nWhich media brand would you let an agent buy from without checking?\nLink in bio.\n#AI #Publishing #Journalism #PR #MediaIndustry",
+    "linkedin": "Dubai wants an index that scores how ready government websites are for AI agents, Dubai Future Foundation deputy CEO Abdulaziz Al Jaziri told Pete Pachal at Dubai Future Week. Publishers did that years ago and know what comes next: bots nobody verifies.\n\nSiri co-founder Tom Gruber's buyer agents meeting seller agents still need a reputation keeper, and the foundation's Khalifa Al Qama says none exists yet. Pachal argues publishers' brands already do that job; some, like TIME, have built agents of their own. What's unclear is whether anyone will pay. (The foundation sponsored his travel.)\n\nThe column: https://mediacopilot.ai/media-brands-still-have-a-role-in-a-world-of-ai-agents/"
+  }
+}
