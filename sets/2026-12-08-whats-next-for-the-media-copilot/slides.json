@@ -1,0 +1,73 @@
+{
+  "slug": "whats-next-for-the-media-copilot",
+  "title": "What’s next for The Media Copilot",
+  "url": "https://mediacopilot.ai/whats-next-for-the-media-copilot/",
+  "notes": "Emphasis markup: [[word]] renders in the accent yellow. Use on two slides per set at most.",
+  "slides": [
+    {
+      "type": "cover",
+      "lines": [
+        "We spent a year letting AI write the news.",
+        "Then we checked the numbers.",
+        "Here's what changes at The Media Copilot:"
+      ]
+    },
+    {
+      "type": "number",
+      "big": "76%",
+      "text": "fewer organic search clicks per article for stories credited only to our AI byline, The Copilot, than for stories with no AI byline. Twelve months of our own data."
+    },
+    {
+      "type": "story",
+      "headline": "Put a person in and the gap closes.",
+      "deck": "Stories pairing The Copilot with a human credit held their own against fully human work. Our best performer in Google and AI search alike: a review of AI transcription tools tested by human journalists."
+    },
+    {
+      "type": "story",
+      "headline": "Readers already feel the same way.",
+      "deck": "In the Reuters Institute's latest Generative AI and News Report, only 12% of people across nine countries were comfortable with news made entirely by AI, and 19% with human oversight."
+    },
+    {
+      "type": "hero",
+      "headline": "After a year of experiments, we're retiring our [[AI byline]].",
+      "deck": "Every story now carries the reporter's name, plus a disclosure when AI wrote significant parts."
+    },
+    {
+      "type": "quote",
+      "quote": "“the byline doesn't just establish authorship, but accountability.”",
+      "deck": "Pete Pachal, on why the name on a story matters more than whether a machine wrote some of it. The reporter now signs off on every story carrying their name."
+    },
+    {
+      "type": "list",
+      "lead": "What the reporter has to bring:",
+      "items": [
+        "A quote nobody else has.",
+        "A piece of new information.",
+        "A specific insight or perspective."
+      ],
+      "tail": "AI can help with the rest."
+    },
+    {
+      "type": "story",
+      "headline": "The beat narrows to AI visibility.",
+      "deck": "How content is seen and represented in AI answers is now the center of what we cover, for newsrooms and PR teams alike. Pete's columns were already there."
+    },
+    {
+      "type": "thesis",
+      "text": "AI can be part of the process. But a [[person]] has to bring something to the story that the [[machine]] can't. Every Media Copilot story now has to pass that test."
+    },
+    {
+      "type": "closer",
+      "lines": [
+        "Full column at mediacopilot.ai.",
+        "Link in bio."
+      ],
+      "question": "Would you trust a story more if you knew which parts a person wrote?",
+      "footer": "mediacopilot.ai"
+    }
+  ],
+  "captions": {
+    "instagram": "For a year The Media Copilot published news stories written mostly by an LLM under the byline The Copilot. Nick Ferrandino went through 12 months of our traffic: those stories drew far fewer search clicks than the rest, while stories that paired the AI with a human reporter held up fine.\nPete Pachal's column this week lays out what follows. The AI byline retires, reporters sign off on every story that carries their name, and AI visibility becomes the center of what we cover.\nWould you put your name on a story a machine drafted?\nLink in bio.\n#AI #Journalism #Publishing #PR #MediaIndustry",
+    "linkedin": "Stories credited only to The Media Copilot's AI byline drew 76% fewer organic search clicks per article than stories with no AI byline, Nick Ferrandino found in 12 months of site data. Stories pairing the AI with a human credit held their own.\n\nPete Pachal's column sets out what follows: the Copilot byline retires, reporters sign off on every story under their name, with a disclosure when AI wrote significant parts, and the GEO consulting practice for media and PR is open.\n\nThe column: https://mediacopilot.ai/whats-next-for-the-media-copilot/"
+  }
+}
