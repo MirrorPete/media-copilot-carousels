@@ -1,0 +1,73 @@
+{
+  "slug": "every-publisher-needs-someone-in-charge-of-ai-visibility",
+  "title": "Every publisher needs someone in charge of AI visibility",
+  "url": "https://mediacopilot.ai/every-publisher-needs-someone-in-charge-of-ai-visibility/",
+  "notes": "Emphasis markup: [[word]] renders in the accent yellow. Use on two slides per set at most.",
+  "slides": [
+    {
+      "type": "cover",
+      "lines": [
+        "Google just showed publishers how they do in AI answers.",
+        "The clicks are the least of it.",
+        "What AI visibility is worth now:"
+      ]
+    },
+    {
+      "type": "story",
+      "headline": "Clicks and presence have gone separate ways.",
+      "deck": "SEO ran a clean chain: best practices, more clicks, programmatic dollars. An AI answer gives readers what they need, so they often don't click. Visibility and human traffic no longer move together."
+    },
+    {
+      "type": "number",
+      "big": "1%",
+      "text": "click-through from AI answers at The Media Copilot: 733 clicks from 74,300 impressions over about three months. That beats the 0.9% the site gets from search overall."
+    },
+    {
+      "type": "list",
+      "lead": "Where AI visibility pays off now:",
+      "items": [
+        "Audience intelligence.",
+        "Influence you can sell.",
+        "Data for the negotiation."
+      ],
+      "tail": "None of it needs a click."
+    },
+    {
+      "type": "hero",
+      "headline": "Treat visibility as an [[opening bid]].",
+      "deck": "Let the right bots in, even free at first. The data sets your price later."
+    },
+    {
+      "type": "story",
+      "headline": "The rails to get paid already exist.",
+      "deck": "TollBit charges bots per request. Cloudflare lets an AI company make an offer you accept or decline. Google counts more than 3,000 licensing partners across programs that are nearly all invitation-only."
+    },
+    {
+      "type": "quote",
+      "quote": "“the public and the industry learn nothing”",
+      "deck": "Pete Pachal on News Corp settling its scraping case against Brave this month, terms undisclosed, dismissed with prejudice. The fair-use question stays open. Smaller publishers can't wait on the giants."
+    },
+    {
+      "type": "story",
+      "headline": "AI visibility needs an owner.",
+      "deck": "The job looks more like business development than audience growth. Sports Illustrated's owner built an in-house AI platform to find licensing deals. Its events went from fewer than a dozen a year to more than 90."
+    },
+    {
+      "type": "thesis",
+      "text": "Publishers spent a few years arguing about [[whether]] to let AI in. That fight is mostly settled. The next one is about [[price]]."
+    },
+    {
+      "type": "closer",
+      "lines": [
+        "Full column at mediacopilot.ai.",
+        "Link in bio."
+      ],
+      "question": "Would you let a well-behaved AI bot crawl your site for free?",
+      "footer": "mediacopilot.ai"
+    }
+  ],
+  "captions": {
+    "instagram": "PR teams now pick which reporters to pitch partly by whether an outlet can move an AI answer. One agency Pete Pachal has seen built its media strategy around publications with LLM licensing deals.\nHis column this week argues AI visibility is worth owning even when the clicks are thin: it tells you who your audience is, it gives you something to sell, and it sets the price when a buyer comes calling.\nIf AI presence were a line in your budget, whose name would be next to it?\nLink in bio.\n#AI #Publishing #Journalism #PR #MediaIndustry",
+    "linkedin": "Google now counts more than 3,000 licensing partners across programs that pay for content, all but one of them invitation-only. Apple pays more than 20 publishers from a pool split by how much Siri uses each. The money so far is small.\n\nPete Pachal's column argues the point of AI visibility is the data and the negotiating position, and that someone should own it the way business development owns a deal. Microsoft's Publisher Content Marketplace, ProRata's Gist and Cloudflare's Pay Per Use are the other rails he walks through.\n\nThe column: https://mediacopilot.ai/every-publisher-needs-someone-in-charge-of-ai-visibility/"
+  }
+}
